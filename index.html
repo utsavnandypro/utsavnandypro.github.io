@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Utsav Nandy | Cloud &amp; DevOps Engineer</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --badge: #1e293b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .container { max-width: 880px; margin: 0 auto; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 28px;
+      margin-bottom: 36px;
+    }
+    h1 { font-size: 2.2rem; letter-spacing: -0.02em; }
+    .subtitle { color: var(--accent); font-weight: 600; margin-top: 6px; font-size: 1.1rem; }
+    .bio { color: var(--muted); margin-top: 14px; max-width: 680px; }
+    .links { margin-top: 18px; display: flex; gap: 14px; flex-wrap: wrap; }
+    .links a {
+      color: var(--text);
+      text-decoration: none;
+      background: var(--badge);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .links a:hover { border-color: var(--accent); color: var(--accent); }
+    h2 { font-size: 1.35rem; margin-bottom: 18px; color: #e5e7eb; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 40px; }
+    .skill {
+      background: var(--badge);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+    }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 20px; margin-bottom: 40px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+    }
+    .card h3 { font-size: 1.15rem; color: var(--accent); margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.95rem; margin-bottom: 14px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .tag {
+      font-size: 0.78rem;
+      background: #0f172a;
+      color: #93c5fd;
+      padding: 3px 10px;
+      border-radius: 4px;
+      border: 1px solid #1e3a8a;
+    }
+    .card a { color: var(--accent); text-decoration: none; font-size: 0.9rem; font-weight: 600; }
+    .card a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Utsav Nandy</h1>
+      <div class="subtitle">Aspiring Cloud &amp; DevOps Engineer | Linux &bull; Docker &bull; AWS</div>
+      <p class="bio">
+        B.Tech Computer Science &amp; Engineering graduate focused on Linux systems administration,
+        multi-container Docker architectures, reverse proxies, CI/CD automation, and AWS cloud infrastructure.
+      </p>
+      <div class="links">
+        <a href="https://github.com/utsavnandypro" target="_blank">GitHub (@utsavnandypro)</a>
+        <a href="mailto:utsavnandy31@gmail.com">Email Me</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Core Infrastructure &amp; DevOps Stack</h2>
+      <div class="skills">
+        <span class="skill">Linux (Ubuntu / WSL2)</span>
+        <span class="skill">Docker &amp; Docker Compose</span>
+        <span class="skill">Nginx Reverse Proxy</span>
+        <span class="skill">Bash Scripting</span>
+        <span class="skill">Python (Flask)</span>
+        <span class="skill">Git &amp; GitHub Actions</span>
+        <span class="skill">Redis &amp; MySQL</span>
+        <span class="skill">Computer Networking</span>
+        <span class="skill">AWS Cloud Essentials</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Featured DevOps Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>3-Tier Containerized URL Shortener</h3>
+          <p>
+            Architected a 3-tier microservices stack routing external HTTP traffic through an Nginx reverse proxy
+            to a Python Flask application backed by an in-memory Redis store with AOF persistence and health checks.
+          </p>
+          <div class="tags">
+            <span class="tag">Docker Compose</span>
+            <span class="tag">Nginx</span>
+            <span class="tag">Flask</span>
+            <span class="tag">Redis</span>
+            <span class="tag">Internal DNS</span>
+          </div>
+          <a href="https://github.com/utsavnandypro/url-shortener-devops" target="_blank">View Repository &rarr;</a>
+        </div>
+
+        <div class="card">
+          <h3>2-Tier Containerized Web App with Persistent MySQL</h3>
+          <p>
+            Built a multi-container Flask and MySQL application using custom Dockerfiles, multi-stage layer caching,
+            least-privilege database credentials via environment files, and named Docker volumes for data durability.
+          </p>
+          <div class="tags">
+            <span class="tag">Dockerfile</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Named Volumes</span>
+            <span class="tag">Health Checks</span>
+          </div>
+          <a href="https://github.com/utsavnandypro" target="_blank">Explore on GitHub &rarr;</a>
+        </div>
+
+        <div class="card">
+          <h3>Self-Healing Linux &amp; Nginx Web Server Watchdog</h3>
+          <p>
+            Engineered an automated Bash service-monitoring script on Linux using systemd status checks,
+            automatic service recovery, timestamped incident logging, and cron scheduling.
+          </p>
+          <div class="tags">
+            <span class="tag">Linux</span>
+            <span class="tag">Bash</span>
+            <span class="tag">systemd</span>
+            <span class="tag">Nginx</span>
+            <span class="tag">Cron</span>
+          </div>
+          <a href="https://github.com/utsavnandypro" target="_blank">Explore on GitHub &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Deployed automatically via GitHub Actions &bull; Built by Utsav Nandy
+    </footer>
+  </div>
+</body>
+</html>
