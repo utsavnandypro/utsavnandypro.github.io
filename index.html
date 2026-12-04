@@ -6,6 +6,19 @@
   <title>Utsav Nandy </title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
+<script>
+  const carousel = document.getElementById("cert-carousel");
+  const prevBtn = document.getElementById("cert-prev");
+  const nextBtn = document.getElementById("cert-next");
+
+  prevBtn.addEventListener("click", () => {
+    carousel.scrollBy({ left: -300, behavior: "smooth" });
+  });
+
+  nextBtn.addEventListener("click", () => {
+    carousel.scrollBy({ left: 300, behavior: "smooth" });
+  });
+</script>
 <body>
 
   <nav>
@@ -15,6 +28,7 @@
         <a href="#stack">Stack</a>
         <a href="#projects">Projects</a>
         <a href="https://github.com/utsavnandypro" target="_blank">GitHub</a>
+	<a href="#certificates">Certificates</a>
       </div>
     </div>
   </nav>
@@ -268,6 +282,32 @@
         </article>
       </div>
     </section>
+    <section id="certificates" class="bento-section">
+  <div class="section-header">
+    <h2>Certifications & Badges</h2>
+    <div class="carousel-controls">
+      <button type="button" class="carousel-btn" id="cert-prev" aria-label="Previous certificate">&#8592;</button>
+      <button type="button" class="carousel-btn" id="cert-next" aria-label="Next certificate">&#8594;</button>
+    </div>
+  </div>
+
+  <div class="cert-carousel" id="cert-carousel">
+    <!-- Card 1: AWS Knowledge: Cloud Essentials -->
+    <article class="bento-card cert-card">
+      <img src="assets/aws-cloud-essentials.png" alt="AWS Knowledge: Cloud Essentials Badge" class="cert-img" />
+      <div class="cert-info">
+        <span class="cert-issuer">Amazon Web Services (AWS)</span>
+        <h3>AWS Knowledge: Cloud Essentials</h3>
+        <a href="https://www.credly.com/badges/becee807-3d6d-4bff-94a9-d19a81184822/public_url"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="cert-verify">
+          Verify Credential &#8599;
+        </a>
+      </div>
+    </article>
+  </div>
+</section>
 
     <footer>
       <div>&copy; 2026 Utsav Nandy &bull; Built with Modular HTML/CSS &amp; Inline SVG Architecture Diagrams</div>
